@@ -18,7 +18,7 @@ namespace COMP003A.LectureActivity6
 
         public void DisplayInfo()
         {
-            Console.WriteLine($"Name: {Name}, Age: {Age}\n");
+            Console.WriteLine($"Name: {Name}, Age: {Age}");
         }
     }
 }
